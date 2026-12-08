@@ -26,7 +26,56 @@ This post is long. I asked for the gory technical details, so they're all here: 
 
 ## The demo
 
-[DEMO-SECTION: filled in by comm_demo_blog]
+Four things, by voice, from the badge:
+
+1. "Turn off the office lamps." / "Turn on the office lamps."
+2. "Office TV to the dashboards." and back: "Office TV to Apple TV."
+3. "Send a message to the Vestaboard saying hello from Pip."
+4. "Open a video on nexus core." Then "Close it."
+
+None of these goes to the big model. The intent router (more on it below) matches each one as an exact phrase in
+about a millisecond, and the gateway acts:
+
+| Say | What runs | Time to the effect (measured 2026-12-08 with typed text into the same pipeline; speech-to-text comes on top) |
+|---|---|---|
+| office lamps off / on | a Home Assistant service call from the gateway, both lamps at once | 0.3 to 0.5 s from the text reaching the gateway to both lamps changing, 3 of 3 off/on cycles |
+| office TV to the dashboards | a Home Assistant script: an MQTT message to the kiosk Pi, which takes the TV's input over HDMI-CEC | within a second in the script's own tests |
+| office TV to Apple TV | the other script: the Apple TV sleeps, waits, wakes, and claims the input | about 20 s, because the Apple TV ignores a wake right after it went to sleep |
+| a Vestaboard message | Pip's machine sends a timed message to the office Vestaboard Note: it saves what the board showed, shows ours for 60 s, then puts the old one back | 0.13 s to the board write (then the flaps take a few seconds) |
+| a video on nexus core | Pip's machine starts a fullscreen player in my desktop session, playing one fixed clip | 0.4 s to the player starting; "close it" stops it in 0.2 s |
+
+[James: what it's like to say these out loud. You said earlier: "I'm still blown away how fast the response is to turn on and off the lights is" (2026-12-08, 12:24 CT).]
+
+Lights were already fast. The TV, the Vestaboard and the video were not: before today the router heard them as
+"say that again" or sent them to full Pip, which takes seconds and is the wrong tool for flipping an input. So for
+the demo Pip added a small table of named commands to the router. Each one is an exact phrase. A sentence that
+names one of those things without matching a phrase gets a question back, never a guess:
+
+- "Send a message to the board." -> "To put a message on the Vestaboard, say: send to the Vestaboard, then the message."
+- "Send a message to the Vestaboard." -> "What should it say?" and the next thing I say is the message.
+- "Play the video." -> "Play the demo video on nexus core?" and only "yes" plays it.
+- "Change the TV input." -> "Say: office TV to the dashboards, or office TV to Apple TV."
+
+The Vestaboard and the video run on Pip's machine, not in the cluster, through the same relay that carries
+tier 2. The relay only knows three fixed actions (a Note message, play the clip, stop the clip). The badge can ask
+for one of them by name, with a message of up to 45 characters for the board. It can't send a command. Phone
+extensions, which only get tiers 0 and 1, can't ask for them at all.
+
+Getting there took three tries. The first two broke in different ways:
+
+- The router's container image listed its Python files by name. The new commands file wasn't on the list, so the
+  new version crashed on start, and Kubernetes kept the old one running. The first test went to the old router,
+  which sent "send a message to the Vestaboard" to full Pip. Pip answered from its own session: it hadn't sent
+  anything, and it asked before doing something it wasn't sure about ("Should I close Firefox on nexus-core?").
+  The Dockerfile now copies every Python file.
+- The relay runs as a sandboxed user service. Inside that sandbox, ssh refused the system's own config files
+  ("Bad owner or permissions"), so "open a video" failed with "That didn't work. Try again?" The relay now runs
+  ssh without the system config.
+- The third try worked.
+
+The clip is the Big Buck Bunny trailer (Blender Foundation, CC BY 3.0).
+
+[James: keep the clip credit if the clip is in the video. How the recording went, and which take you kept.]
 
 ## How it started
 
