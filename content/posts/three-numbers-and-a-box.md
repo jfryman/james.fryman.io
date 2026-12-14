@@ -20,6 +20,10 @@ Make-me got me into 3D printing altogether. It was so effective that I didn't ev
 
 That isn't to say it was ever easy. It was a Replicator 2. No heated bed, horrible stringing and cooling, and holy cow did I mess that thing up more times than I can count. My friends have a term: Fryman'd. It's when something is going super well and then fails catastrophically. It's a metaphor, but it's also apt for how my life typically goes. More than one spaghetti print happened on that printer.
 
+Here's what Fryman'd looks like:
+
+![A MakerBot Replicator 2 with its build chamber completely filled by a nest of blue spaghetti filament](/images/frymand-replicator2.jpg)
+
 Since then I've learned a lot about printers, how slicers work, and whatnot. And now I've got the start of something.
 
 Today I needed some small boxes. Twenty-four of them. So I sent Pip this in Slack:
