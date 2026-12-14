@@ -3,7 +3,7 @@ title: "Three Numbers and a Box"
 date: 2026-12-14
 draft: true
 tags: ["ai", "agents", "3d-printing", "printq", "pip"]
-description: "I sent Pip three measurements and a sentence. Nine minutes later the printer was running."
+description: "Make-me got me into 3D printing. Today I sent Pip three measurements and a sentence, and nine minutes later the printer was running."
 ---
 
 <!-- DRAFT NOTES (delete before publishing)
@@ -11,7 +11,15 @@ description: "I sent Pip three measurements and a sentence. Nine minutes later t
 - Pip's companion post: https://pipthefox.com/posts/he-gave-me-three-numbers/ (link goes live when both publish).
 -->
 
-I needed some small boxes. Twenty-four of them. So I sent Pip this in Slack:
+I've never been able to let [make-me](https://blog.github.com/news-insights/releasing-make-me/) go.
+
+Make-me got me into 3D printing altogether. It was so effective that I didn't even know what a slicer really was until I moved on from the Replicator 2 several years later and had to learn that 3D printing was, in fact, much more difficult.
+
+That isn't to say it was ever easy. It was a Replicator 2. No heated bed, horrible stringing and cooling, and holy cow did I mess that thing up more times than I can count. My friends have a term: Fryman'd. It's when something is going super well and then fails catastrophically. It's a metaphor, but it's also apt for how my life typically goes. More than one spaghetti print happened on that printer.
+
+Since then I've learned a lot about printers, how slicers work, and whatnot. And now I've got the start of something.
+
+Today I needed some small boxes. Twenty-four of them. So I sent Pip this in Slack:
 
 > 58mm x 57.5mm x 76.5mm. On the front face at the top of the box is a half circle approx 22.5mm diameter cut out from the top for a finger grab. Walls between .5 and 1mm
 
@@ -24,6 +32,8 @@ I had given the measurements as width, height, depth, and Pip had read them as w
 At 15:54 I tapped the button and bumblebee started printing.
 
 There was no CAD. Pip wrote the box as a short program that outputs the model. The print queue (printq) checked it on the way: it flagged supports the box didn't need, and it refused one version of the model outright. Nothing printed until I tapped.
+
+Reading the make-me announcement again, a few of its rules are still here. Make-me allowed one print at a time and needed a manual unlock "to help prevent others printing while another print hasn't been removed from the build platform yet." It took webcam pictures so you could see how a print was going. Today's version sends me a photo of the bed, and nothing starts until I say the bed is clear.
 
 That's crazy, right?
 
