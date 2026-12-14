@@ -3,7 +3,7 @@ title: "Three Numbers and a Box"
 date: 2026-12-14
 draft: true
 tags: ["ai", "agents", "3d-printing", "printq", "pip"]
-description: "I sent Pip three measurements and a sentence. Ten minutes later the printer was running."
+description: "I sent Pip three measurements and a sentence. Nine minutes later the printer was running."
 ---
 
 <!-- DRAFT NOTES (delete before publishing)
@@ -17,11 +17,11 @@ I needed some small boxes. Twenty-four of them. So I sent Pip this in Slack:
 
 That was the whole spec. No sketch, no CAD file.
 
-At 15:45 I sent it. At 15:51 there was a print waiting for me in Slack: a preview, a photo of the bed, the time and filament it would take, and a button.
+At 15:45 I sent it. At 15:48 there was a print waiting for me in Slack: a preview, a photo of the bed, the time and filament it would take, and a button.
 
 I had given the measurements as width, height, depth, and Pip had read them as width, depth, height. Pip had said which way it read them, so I caught it and sent one line back. A minute later the corrected box was sliced and waiting again.
 
-At 15:55 I tapped the button and bumblebee started printing.
+At 15:54 I tapped the button and bumblebee started printing.
 
 There was no CAD. Pip wrote the box as a short program that outputs the model. The print queue (printq) checked it on the way: it flagged supports the box didn't need, and it refused one version of the model outright. Nothing printed until I tapped.
 
