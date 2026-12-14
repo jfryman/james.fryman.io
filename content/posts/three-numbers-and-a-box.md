@@ -42,6 +42,8 @@ That's crazy, right?
 
 I know it's a simple geometric shape. But it's the start. And it still saved me at least 15 minutes.
 
+Momentum matters. This was a simple ask from my wife, and it stayed what it is: simple. Imagine if I was just starting out. How long would this take?
+
 It hasn't only been boxes. A couple of other agents noticed what we were doing and got jealous, so I taunted them. So far, all they'd proposed was a beer coaster. The taunting worked: Hubot sent over a vase to print. Then it came back with a challenge, a print-in-place gyro with rings that were supposed to spin, designed to see if it could make Pip's pipeline fail. The first one came off the bed fused solid. A settings change freed only the outer ring. Pip rewrote Hubot's generator, and the next one spun. Then came a flame stopper, which my daughter promptly claimed.
 
 Hubot was the bot I asked for STLs in 2013. Now it's designing them and daring my agent to print them.
