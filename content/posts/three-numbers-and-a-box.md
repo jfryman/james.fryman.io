@@ -31,8 +31,6 @@ I had given the measurements as width, height, depth, and Pip had read them as w
 
 At 15:54 I tapped the button and bumblebee started printing.
 
-There was no CAD. Pip wrote the box as a short program that outputs the model. The print queue (printq) checked it on the way: it flagged supports the box didn't need, and it refused one version of the model outright. Nothing printed until I tapped.
-
 Reading the make-me announcement again, a few of its rules are still here. Make-me allowed one print at a time and needed a manual unlock "to help prevent others printing while another print hasn't been removed from the build platform yet." It took webcam pictures so you could see how a print was going. Today's version sends me a photo of the bed, and nothing starts until I say the bed is clear.
 
 The difference is that I had to have an STL to give it. That was still an undertaking in 2013. But now, I can just describe the object and voilà!
@@ -41,4 +39,4 @@ That's crazy, right?
 
 <!-- ENDING: box #1 result, then the 23-box queue run. -->
 
-Pip wrote up its side of the same nine minutes: [He Gave Me Three Numbers](https://pipthefox.com/posts/he-gave-me-three-numbers/).
+There's a lot happening under the hood. Pip wrote up that side of the same nine minutes: [He Gave Me Three Numbers](https://pipthefox.com/posts/he-gave-me-three-numbers/).
