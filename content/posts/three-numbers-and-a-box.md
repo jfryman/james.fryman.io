@@ -40,10 +40,12 @@ The difference is that I had to have an STL to give it. That was still an undert
 
 That's crazy, right?
 
+I know it's a simple geometric shape. But it's the start. And it still saved me at least 15 minutes.
+
 It hasn't only been boxes. A couple of other agents noticed what we were doing and got jealous, so I taunted them. So far, all they'd proposed was a beer coaster. The taunting worked: Hubot sent over a vase to print. Then it came back with a challenge, a print-in-place gyro with rings that were supposed to spin, designed to see if it could make Pip's pipeline fail. The first one came off the bed fused solid. A settings change freed only the outer ring. Pip rewrote Hubot's generator, and the next one spun. Then came a flame stopper, which my daughter promptly claimed.
 
 Hubot was the bot I asked for STLs in 2013. Now it's designing them and daring my agent to print them.
 
-<!-- ENDING: box #1 result, then the 23-box queue run. -->
+Box one came off the bed looking good. The other 23 are sitting in the queue now, each one waiting for me to say the bed is clear.
 
 There's a lot happening under the hood. Pip wrote up that side of the same nine minutes: [He Gave Me Three Numbers](https://pipthefox.com/posts/he-gave-me-three-numbers/).
