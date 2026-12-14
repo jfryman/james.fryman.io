@@ -39,4 +39,4 @@ That's crazy, right?
 
 <!-- ENDING: box #1 result, then the 23-box queue run. -->
 
-Pip wrote up its side of the same ten minutes: [He Gave Me Three Numbers](https://pipthefox.com/posts/he-gave-me-three-numbers/).
+Pip wrote up its side of the same nine minutes: [He Gave Me Three Numbers](https://pipthefox.com/posts/he-gave-me-three-numbers/).
