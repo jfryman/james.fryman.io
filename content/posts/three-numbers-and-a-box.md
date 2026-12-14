@@ -13,6 +13,8 @@ description: "Make-me got me into 3D printing. Today I sent Pip three measuremen
 
 I've never been able to let [make-me](https://blog.github.com/news-insights/releasing-make-me/) go.
 
+I was introduced to make-me when I joined GitHub. There was a printer at HQ 2.0, and I had never seen one. That afternoon I was printing stuff, by telling Hubot (GitHub's bot) that I wanted an STL.
+
 Make-me got me into 3D printing altogether. It was so effective that I didn't even know what a slicer really was until I moved on from the Replicator 2 several years later and had to learn that 3D printing was, in fact, much more difficult.
 
 That isn't to say it was ever easy. It was a Replicator 2. No heated bed, horrible stringing and cooling, and holy cow did I mess that thing up more times than I can count. My friends have a term: Fryman'd. It's when something is going super well and then fails catastrophically. It's a metaphor, but it's also apt for how my life typically goes. More than one spaghetti print happened on that printer.
