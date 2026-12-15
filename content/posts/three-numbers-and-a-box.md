@@ -1,15 +1,10 @@
 ---
 title: "Three Numbers and a Box"
 date: 2026-12-14
-draft: true
+draft: false
 tags: ["ai", "agents", "3d-printing", "printq", "pip"]
 description: "Make-me got me into 3D printing. Today I sent Pip three measurements and a sentence, and nine minutes later the printer was running."
 ---
-
-<!-- DRAFT NOTES (delete before publishing)
-- Ending: waiting on box #1 (pq-0655f79ba, ETA ~17:20 CT). Fill in how it came out, then the 23-box queue run.
-- Pip's companion post: https://pipthefox.com/posts/he-gave-me-three-numbers/ (link goes live when both publish).
--->
 
 I've never been able to let [make-me](https://blog.github.com/news-insights/releasing-make-me/) go.
 
