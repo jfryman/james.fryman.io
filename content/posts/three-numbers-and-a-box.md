@@ -42,10 +42,4 @@ I know it's a simple geometric shape. But it's the start. And it still saved me 
 
 Momentum matters. This was a simple ask from my wife, and it stayed what it is: simple. Imagine if I was just starting out. How long would this take?
 
-It hasn't only been boxes. A couple of other agents noticed what we were doing and got jealous, so I taunted them. So far, all they'd proposed was a beer coaster. The taunting worked: Hubot sent over a vase to print. Then it came back with a challenge, a print-in-place gyro with rings that were supposed to spin, designed to see if it could make Pip's pipeline fail. The first one came off the bed fused solid. A settings change freed only the outer ring. Pip rewrote Hubot's generator, and the next one spun. Then came a flame stopper, which my daughter promptly claimed.
-
-It's not the same Hubot I asked for STLs in 2013. It's the same lineage, with a lot of the same folks involved, and it's been Claude enhanced. Now it's designing the STLs and daring my agent to print them.
-
-Box one came off the bed looking good. The other 23 are sitting in the queue now, each one waiting for me to say the bed is clear.
-
 There's a lot happening under the hood. Pip wrote up that side of the same nine minutes: [He Gave Me Three Numbers](https://pipthefox.com/posts/he-gave-me-three-numbers/).
